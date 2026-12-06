@@ -15,5 +15,6 @@ submitBtn.addEventListener("click", () => {
     console.log(habit)
     Habit.addHabitToLocalStorage(habit,habitArray);
     habitArray = JSON.parse(localStorage.getItem("habit"));
+    window.location.href = "main.html";
 });
 
